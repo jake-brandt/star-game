@@ -25,6 +25,12 @@ npm install
 npm run dev
 ```
 
+To expose the dev server beyond localhost (for example, if you want to open it from another device on your network), use:
+
+```bash
+npm run dev -- --host
+```
+
 ## Termux on Android
 
 This should run without issue on Termux on Android. After `npm run dev`, visit the local server at `http://localhost:5173` on your phone.
