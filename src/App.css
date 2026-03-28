@@ -1,3 +1,7 @@
+.app-shell {
+  position: relative;
+}
+
 .app {
   display: flex;
   flex-direction: column;
@@ -6,6 +10,15 @@
   max-width: 1200px;
   margin: 0 auto;
   animation: fadeIn 0.8s ease both;
+}
+
+.confetti {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 100;
 }
 
 .hero {
@@ -78,6 +91,22 @@ select {
 .primary:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 25px rgba(226, 75, 46, 0.25);
+}
+
+.secondary {
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-weight: 600;
+  background: #fff;
+  color: var(--ink-strong);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(30, 27, 36, 0.12);
 }
 
 .score {

@@ -1,16 +1,30 @@
-# React + Vite
+# Star Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This app was completely vibe coded on my phone, and I have not reviewed the code at all myself.
 
-Currently, two official plugins are available:
+## What is it?
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A star-placement logic puzzle. Each board is split into regions, and the goal is to place stars while following the rules below.
 
-## React Compiler
+## How to Play
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Place exactly one star in every row.
+- Place exactly one star in every column.
+- Place exactly one star in every region.
+- Stars may not touch diagonally.
+- Click a cell once to mark it as not a candidate, click again to place a star.
 
-## Expanding the ESLint configuration
+## Requirements
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js (includes npm)
+
+## Install and Run
+
+```bash
+npm install
+npm run dev
+```
+
+## Termux on Android
+
+This should run without issue on Termux on Android. After `npm run dev`, visit the local server at `http://localhost:5173` on your phone.
